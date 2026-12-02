@@ -1,0 +1,20 @@
+{
+  "name": "skill-plugin-builder-local",
+  "interface": {
+    "displayName": "Конструктор скиллов и плагинов"
+  },
+  "plugins": [
+    {
+      "name": "codex-skill-plugin-builder",
+      "source": {
+        "source": "local",
+        "path": "./"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

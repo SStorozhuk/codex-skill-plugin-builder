@@ -1,0 +1,4 @@
+interface:
+  display_name: "Собрать плагин"
+  short_description: "Согласование процесса и сборка пакета для Codex"
+  default_prompt: "Используй $build-codex-plugin, чтобы спроектировать и собрать мой плагин."

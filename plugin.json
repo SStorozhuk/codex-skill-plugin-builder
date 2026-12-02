@@ -1,0 +1,10 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "codex-skill-plugin-builder",
+  "version": "0.1.0",
+  "description": "Создаёт скиллы по подробному интервью и подбору источников GitHub. Проектирует и собирает плагины из скиллов под Codex.",
+  "author": {
+    "name": "SStorozhuk"
+  },
+  "repository": "https://github.com/SStorozhuk/codex-skill-plugin-builder"
+}

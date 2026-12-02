@@ -1,0 +1,15 @@
+{
+  "name": "codex-skill-plugin-builder",
+  "version": "0.1.0",
+  "description": "Создаёт скиллы по подробному интервью и подбору источников GitHub. Проектирует и собирает плагины из скиллов под Codex.",
+  "author": {
+    "name": "SStorozhuk"
+  },
+  "repository": "https://github.com/SStorozhuk/codex-skill-plugin-builder",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Конструктор скиллов и плагинов",
+    "shortDescription": "Создание скиллов и сборка плагинов Codex",
+    "longDescription": "Выберите режим «Собрать скилл» или «Собрать плагин». Конструктор уточнит требования, подберёт источники для каждого скилла и проверит готовый пакет."
+  }
+}

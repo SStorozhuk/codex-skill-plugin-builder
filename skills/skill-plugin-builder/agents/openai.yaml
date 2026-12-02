@@ -1,0 +1,4 @@
+interface:
+  display_name: "Конструктор скиллов и плагинов"
+  short_description: "Выбор режима и сборка скиллов или плагинов Codex"
+  default_prompt: "Используй $skill-plugin-builder и спроси, что будем собирать."

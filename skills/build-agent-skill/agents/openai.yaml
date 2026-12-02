@@ -1,0 +1,4 @@
+interface:
+  display_name: "Собрать скилл"
+  short_description: "Интервью, выбор основы на GitHub и проверка скилла"
+  default_prompt: "Используй $build-agent-skill, чтобы собрать скилл по моим требованиям."
